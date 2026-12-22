@@ -1,4 +1,4 @@
- name: CI
+name: CI
 
 on:
   push:
@@ -10,4 +10,3 @@ jobs:
     steps:
       - name: Say hello
         run: echo "Hello from GitHub Actions"
-
