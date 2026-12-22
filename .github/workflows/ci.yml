@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 name: CI
 
 on:
@@ -10,3 +11,6 @@ jobs:
     steps:
       - name: Say hello
         run: echo "Hello from GitHub Actions"
+=======
+
+>>>>>>> 5c15a2475132d9c234d7773fc2094b1cbb955c1a
